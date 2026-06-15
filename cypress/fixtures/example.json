@@ -1,0 +1,19 @@
+{
+  "name": "Lana Soselia",
+  "email": "lan.soseliaa@gmail.com",
+  "password": "Password123",
+  "wrongEmail": "wrong.user999@gmail.com",
+  "wrongPassword": "WrongPassword!",
+  "days": "15",
+  "months": "June",
+  "years": "1995",
+  "firstName": "Lana",
+  "lastName": "Soselia",
+  "company": "Bank",
+  "address": "Chavchavadze Ave 5",
+  "country": "United States",
+  "state": "Georgia",
+  "city": "Tbilisi",
+  "zipcode": "0179",
+  "mobileNumber": "599123456"
+}
